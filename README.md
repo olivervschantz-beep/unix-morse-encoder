@@ -22,3 +22,7 @@ For a detailed breakdown of the development process and signal protocol design, 
 To build the project:
 ```bash
 make
+```
+To run the program (reads from input file, writes to output file):
+```bash
+./as1 input.txt output.txt
